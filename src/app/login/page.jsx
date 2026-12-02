@@ -11,7 +11,7 @@ export default function Login() {
     const [error, setError] = useState("");
     const [showPassword, setShowPassword] = useState(false);
 
-    const validUsername = "geraldez";
+    const validUsername = "ShyraGeraldez";
     const validPassword = "121706";
 
     function handleLogin() {
